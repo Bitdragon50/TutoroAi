@@ -1,0 +1,6 @@
+{
+  "name": "Tutoro",
+  "description": "An interactive, personalized GCSE Science and Mathematics learning platform offering customized lesson plans, past-paper style quizzes, and instant expert AI tutoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
